@@ -1,7 +1,21 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    {"source": "/aci", "destination": "https://aci-sepia.vercel.app/aci"},
-    {"source": "/aci/:path*", "destination": "https://aci-sepia.vercel.app/aci/:path*"}
+    {
+      "source": "/aci",
+      "destination": "https://aci-sepia.vercel.app/aci"
+    },
+    {
+      "source": "/aci/:path*",
+      "destination": "https://aci-sepia.vercel.app/aci/:path*"
+    },
+    {
+      "source": "/hayathikayen",
+      "destination": "https://hayathikayen.vercel.app/hayathikayen"
+    },
+    {
+      "source": "/hayathikayen/:path*",
+      "destination": "https://hayathikayen.vercel.app/hayathikayen/:path*"
+    }
   ]
 }
