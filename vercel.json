@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {"source": "/aci", "destination": "https://aci-sepia.vercel.app/aci"},
+    {"source": "/aci/:path*", "destination": "https://aci-sepia.vercel.app/aci/:path*"}
+  ]
+}
